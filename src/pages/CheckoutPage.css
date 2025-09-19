@@ -1,0 +1,64 @@
+.checkout-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f8f8;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.checkout-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  max-width: 90%;
+}
+
+.checkout-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.checkout-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-card input,
+.checkout-card textarea,
+.checkout-card select {
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.checkout-card textarea {
+  resize: none;
+  height: 80px;
+}
+
+.payment-label {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.checkout-card button {
+  margin-top: 15px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.checkout-card button:hover {
+  background-color: #218838;
+}
